@@ -1,0 +1,168 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI',sans-serif;
+  background:
+  radial-gradient(circle at top left,#1e3a8a,transparent 30%),
+  radial-gradient(circle at bottom right,#7c3aed,transparent 30%),
+  #0f172a;
+
+  color:white;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:30px;
+}
+
+.hero{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.avatar{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#60a5fa,#a78bfa);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:3rem;
+  font-weight:bold;
+  margin:0 auto 25px;
+}
+
+.hero h1{
+  font-size:4rem;
+  font-weight:800;
+
+  background:linear-gradient(
+    90deg,
+    #60a5fa,
+    #a78bfa
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+
+  margin-bottom:15px;
+}
+
+.hero h3{
+  color:#cbd5e1;
+  margin-bottom:30px;
+}
+
+.links{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.links a{
+  text-decoration:none;
+  color:white;
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed
+  );
+
+  padding:12px 22px;
+  border-radius:10px;
+  transition:.3s;
+}
+
+.links a:hover{
+  transform:translateY(-5px);
+}
+
+.section{
+  margin-top:70px;
+}
+
+.section h2{
+  text-align:center;
+  margin-bottom:25px;
+  font-size:2rem;
+}
+
+.glass{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(12px);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  padding:25px;
+  border-radius:20px;
+
+  text-align:center;
+}
+
+.skills{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(140px,1fr));
+
+  gap:15px;
+}
+
+.skills div{
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed
+  );
+
+  padding:15px;
+  border-radius:30px;
+  text-align:center;
+  font-weight:600;
+}
+
+.project-card{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(12px);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  padding:25px;
+  border-radius:20px;
+
+  margin-bottom:20px;
+
+  transition:.3s;
+}
+
+.project-card:hover{
+  transform:translateY(-8px);
+}
+
+.project-card h3{
+  color:#60a5fa;
+  margin-bottom:10px;
+}
+
+.project-card p{
+  margin-bottom:12px;
+  color:#e2e8f0;
+}
+
+.tech{
+  color:#94a3b8;
+  font-size:14px;
+}
+
+footer{
+  text-align:center;
+  margin-top:70px;
+  padding:25px;
+  color:#94a3b8;
+}
